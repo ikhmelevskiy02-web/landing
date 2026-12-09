@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="База знаний Т-БКИ: судебная работа, персональные данные, договорная работа, пользователи кредитных историй и полезные ссылки.">
+  <title>База знаний Т-БКИ</title>
+  <link rel="stylesheet" href="styles.css?v=20261209-court-materials">
+  <script src="app.js?v=20261123-recipients" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Основная навигация">
+      <a class="brand" href="#overview" aria-label="База знаний Т-БКИ — главная"><img src="assets/tbki-logo.svg" alt="Т-БКИ" width="156" height="58"></a>
+      <div class="nav-label">БАЗА ЗНАНИЙ</div>
+      <nav class="nav-list" aria-label="Разделы базы знаний">
+        <a class="nav-item active" href="#overview" data-view="overview"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="m3.5 10 8.5-7 8.5 7v9a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2z"/><path d="M9 21v-7h6v7"/></svg></span>Главная</a>
+        <details class="nav-group" id="legal-processes">
+          <summary class="nav-item nav-group-toggle"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M8 3h8l4 4v13a1 1 0 0 1-1 1H8a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z"/><path d="M16 3v5h4M10 12h6M10 16h4"/></svg></span><span>Юридические процессы</span><svg class="nav-chevron" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+          <div class="nav-sublist">
+            <a class="nav-item" href="#pd" data-view="pd"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="m12 2.5 8 3.5v6c0 5-3.3 8.5-8 10-4.7-1.5-8-5-8-10V6z"/><path d="m9 12 2 2 4-4"/></svg></span>ПД</a>
+            <a class="nav-item" href="#court" data-view="court"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 3v17M5 6h14M8 21h8M5 6l-3 6h6L5 6Zm14 0-3 6h6l-3-6Z"/></svg></span>Судебная работа</a>
+            <a class="nav-item" href="#contracts" data-view="contracts"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M7 3h8l4 4v13a1 1 0 0 1-1 1H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z"/><path d="M15 3v5h4M9 12h6M9 16h5"/></svg></span>Договорная работа</a>
+          </div>
+        </details>
+        <a class="nav-item" href="#links" data-view="links"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M10 13a5 5 0 0 0 7.1 0l2-2a5 5 0 0 0-7.1-7.1l-1.1 1.1"/><path d="M14 11a5 5 0 0 0-7.1 0l-2 2a5 5 0 0 0 7.1 7.1l1.1-1.1"/></svg></span>Полезные ссылки</a>
+        <a class="nav-item" href="#company" data-view="company"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h2m4 0h2M8 11h2m4 0h2M9 21v-5h6v5"/></svg></span>Карточка компании</a>
+        <a class="nav-item" href="#users" data-view="users"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="9" cy="8" r="3"/><path d="M3.5 20v-1.5a5.5 5.5 0 0 1 11 0V20M16.5 5.5a3 3 0 0 1 0 5.8M16.5 14a5 5 0 0 1 4 5v1"/></svg></span>Получатели сведений</a>
+      </nav>
+    </aside>
+    <main class="main-area">
+      <header class="topbar"><div class="breadcrumbs"><span>Т-БКИ</span><span class="crumb-sep">/</span><span id="crumb-current">База знаний</span></div></header>
+      <section class="view active" id="view-overview" aria-labelledby="overview-title">
+        <div class="welcome-row"><div><div class="eyebrow">БАЗА ЗНАНИЙ Т-БКИ</div><h1 id="overview-title">База знаний<br>Т-БКИ</h1><p class="overview-lead">База знаний объединяет материалы юридического отдела по ключевым процессам Т-БКИ. Судебная работа, договорная работа, ПД.</p></div></div>
+        <div class="section-heading"><h2>Разделы</h2></div>
+        <div class="quick-grid">
+          <a class="quick-card" href="#pd"><span class="card-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></span><strong>ПД</strong><span class="quick-card-description">Источники получения персональных данных и основные процессы их обработки.</span></a>
+          <a class="quick-card" href="#court"><span class="card-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></span><strong>Судебная работа</strong><span class="quick-card-description">Порядок работы с судебными документами, подготовки и подачи ответа.</span></a>
+          <a class="quick-card" href="#contracts"><span class="card-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></span><strong>Договорная работа</strong></a>
+          <a class="quick-card" href="#links"><span class="card-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></span><strong>Полезные ссылки</strong><span class="quick-card-description">Рабочие системы, документы и справочные материалы.</span></a>
+          <a class="quick-card" href="#company"><span class="card-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></span><strong>Карточка компании</strong><span class="quick-card-description">Основные сведения и реквизиты АО «Т-БКИ».</span></a>
+          <a class="quick-card" href="#users"><span class="card-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></span><strong>Получатели сведений</strong><span class="quick-card-description">Кому и на каких условиях предоставляются кредитные отчёты и сведения из кредитных историй.</span></a>
+        </div>
+        <section class="team-section" aria-labelledby="team-title">
+          <h2 id="team-title">Ответственные</h2>
+          <div class="team-grid">
+            <a class="team-card" href="https://my.tbank.ru/profile/913384/work" target="_blank" rel="noopener noreferrer"><span class="team-person"><strong>Кузнецова Юлия</strong><span>Руководитель юридического отдела</span></span><svg class="team-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            <a class="team-card" href="https://my.tbank.ru/profile/1307944/work?utm_source=time_profile" target="_blank" rel="noopener noreferrer"><span class="team-person"><strong>Хмелевский Игнат</strong><span>Юрисконсульт</span></span><svg class="team-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          </div>
+        </section>
+      </section>
+      <section class="view" id="view-court" aria-labelledby="court-title" hidden>
+        <div class="eyebrow">БАЗА ЗНАНИЙ Т-БКИ</div>
+        <h1 id="court-title">Судебная работа</h1>
+        <p class="court-lead">Порядок работы с поступившими судебными документами: от регистрации и проверки дела до подготовки ответа, подачи в суд и фиксации результата.</p>
+        <p class="court-updated">По инструкции от 28 октября 2026 года</p>
+
+        <section class="court-section" aria-labelledby="court-route-title">
+          <h2 id="court-route-title">Порядок действий</h2>
+          <ol class="court-steps">
+            <li><strong>Получите и зарегистрируйте документ</strong><p>Сохраните письмо и вложения либо сканы бумажного документа, конверт и сведения о вручении. Проверьте дату заседания и срок ответа. В день получения создайте или дополните запись в реестре судебных дел.</p></li>
+            <li><strong>Проверьте роль Т-БКИ</strong><p>Сверьте участников и процессуальное положение Бюро по поступившему документу. Если есть документы суда или предыдущие материалы дела, сопоставьте сведения с ними.</p></li>
+            <li><strong>Найдите дело на сайте суда</strong><p>Выберите суд, указанный в документе, и ищите по номеру дела, фамилии истца или уникальному идентификатору. Сверьте найденное дело по участникам и предмету спора. Если карточки ещё нет, зафиксируйте дату повторной проверки в реестре.</p></li>
+            <li><strong>Проверьте карточку дела</strong><p>Уточните роль Т-БКИ, дату заседания и события во вкладках с участниками и движением дела. Обновите номер дела, роль и ближайшее действие в реестре.</p></li>
+            <li><strong>Подготовьте ответ</strong><p>Если Т-БКИ — ответчик по иску, подготовьте проект отзыва. По запросу суда состав и объём ответа согласуйте с юристами. Жалобы, судебные акты и вопросы с неясной ролью передайте юристам.</p></li>
+            <li><strong>Подайте согласованный документ</strong><p>Для гражданского дела используйте ГАС «Правосудие». До подачи направьте копии участникам. Проверьте суд, номер дела, полномочия представителя, подписанный документ и приложения. После отправки сохраните номер обращения и проверьте результат его обработки.</p></li>
+            <li><strong>Зафиксируйте результат</strong><p>Дополните запись в реестре датой и результатом подачи, сохраните материалы в папке дела. Если ответ суда ещё ожидается, укажите следующее действие и дату проверки.</p></li>
+          </ol>
+        </section>
+
+        <section class="court-section" aria-labelledby="court-response-title">
+          <h2 id="court-response-title">Подготовка проекта отзыва</h2>
+          <div class="court-detail">
+            <p>Запустите процесс «Подготовить отзыв Т-БКИ на иск» в корпоративном канале. Добавьте ссылку на материалы дела, полный текст просительной части иска и уточнения требований. Если текст есть только в скане, распознайте его и сверьте с оригиналом.</p>
+            <p>Укажите, хранятся ли оспариваемые сведения в Т-БКИ, были ли обращения истца и какие меры приняты. Заполните известные реквизиты: суд, номер дела, ФИО истца и других участников.</p>
+            <p>Полученный Word-файл — предварительный проект. Сверьте его с материалами дела, заполните выделенные поля и передайте юристу на согласование. Участникам и в суд направляйте только согласованный документ.</p>
+          </div>
+        </section>
+
+        <section class="court-section" aria-labelledby="court-urgent-title">
+          <h2 id="court-urgent-title">Когда сразу подключить юристов</h2>
+          <div class="court-detail"><p>Если срок близок, прошёл или неясен; роль Т-БКИ расходится в документах; дело не найдено, но уже требуется действие; поступили судебный приказ, решение или жалоба; документ отклонён судом либо нет подтверждения его приёма.</p></div>
+        </section>
+
+        <section class="court-materials" aria-labelledby="court-materials-title">
+          <div><div class="eyebrow">МАТЕРИАЛЫ</div><h2 id="court-materials-title">Материалы по судебной работе</h2><p>Подробный порядок работы с судебными документами, реестр учёта дел и архив документов.</p></div>
+          <div class="court-materials-links">
+            <a class="court-materials-link" href="https://data.tbank.ru/f/270173105" target="_blank" rel="noopener noreferrer">Открыть папку с инструкциями <span aria-hidden="true">↗</span></a>
+            <a class="court-materials-link" href="https://docs.yandex.ru/edit/d/fsrqcBaN2pIKXhVZnj9lFCPegnqahzm72s0qoIz-cKg6cjlGckdQZ1lpQQ?source=docs" target="_blank" rel="noopener noreferrer">Реестр судебных дел <span aria-hidden="true">↗</span></a>
+            <a class="court-materials-link" href="https://data.tbank.ru/apps/files/files/270172202?dir=%2F%D0%A1%D1%83%D0%B4%D0%B5%D0%B1%D0%BD%D0%B0%D1%8F%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%20(%D0%A2-%D0%91%D0%9A%D0%98)" target="_blank" rel="noopener noreferrer">Архив судебных документов <span aria-hidden="true">↗</span></a>
+          </div>
+        </section>
+      </section>
+      <section class="view" id="view-pd" aria-labelledby="pd-title" hidden>
+        <div class="eyebrow">БАЗА ЗНАНИЙ Т-БКИ</div>
+        <h1 id="pd-title">Персональные данные</h1>
+        <p class="pd-lead">Источники получения персональных данных в основных процессах Т-БКИ. Для каждого источника указаны поступающие сведения и их дальнейшая обработка.</p>
+        <div class="pd-grid">
+          <article class="pd-card">
+            <div class="pd-source-label">ИСТОЧНИК ПОЛУЧЕНИЯ ПД</div>
+            <h2>Авторизация в личном кабинете</h2>
+            <p>Сведения поступают при входе субъекта через ЕСИА или T-ID: ФИО, дата рождения, пол, гражданство, паспортные данные, номер телефона, ИНН и СНИЛС. Т-БКИ фиксирует логи авторизации.</p>
+          </article>
+          <article class="pd-card">
+            <div class="pd-source-label">ИСТОЧНИК ПОЛУЧЕНИЯ ПД</div>
+            <h2>Запрос кредитного отчёта</h2>
+            <p>Источник — запрос субъекта в авторизованной сессии личного кабинета. Для формирования отчёта используются идентификаторы субъекта и сведения кредитной истории. Отчёт скачивается на устройство субъекта и после сессии не хранится в личном кабинете; в Т-БКИ остаются технические логи запроса.</p>
+          </article>
+          <article class="pd-card">
+            <div class="pd-source-label">ИСТОЧНИК ПОЛУЧЕНИЯ ПД</div>
+            <h2>Телефонные обращения</h2>
+            <p>Источник — сведения, которые человек сообщает по телефону. Обрабатываются ФИО, номер телефона и данные, прозвучавшие в разговоре. Звонок записывается; аудиозапись хранится в портале «Тюк» АО «Т-Банк».</p>
+          </article>
+          <article class="pd-card">
+            <div class="pd-source-label">ИСТОЧНИК ПОЛУЧЕНИЯ ПД</div>
+            <h2>Запись в офис</h2>
+            <p>Источник — обращение субъекта для записи на визит. Т-БКИ получает ФИО и телефон для связи. Для оформления пропуска АО «Т-Банк» обрабатывает ФИО и паспортные данные; сведения фиксируются в системе «Майти».</p>
+          </article>
+          <article class="pd-card pd-card-wide">
+            <div class="pd-source-label">ИСТОЧНИК ПОЛУЧЕНИЯ ПД</div>
+            <h2>Письменные обращения и запросы</h2>
+            <p>Источник — письма и приложения, поступающие по электронной почте или Почтой России от субъектов кредитных историй, представителей, финансовых управляющих, организаций, судов и государственных органов. В них могут быть данные заявителя, субъекта кредитной истории и других лиц. Состав зависит от обращения; материалы регистрируются в Kaiten, бумажные оригиналы хранятся в архиве Т-БКИ.</p>
+          </article>
+        </div>
+        <section class="pd-board" aria-labelledby="pd-board-title">
+          <div><div class="eyebrow">МАТЕРИАЛЫ</div><h2 id="pd-board-title">Матрица обработки ПД</h2></div>
+          <a class="pd-board-link" href="https://whiteboard.t-tech.team/app/board/16b8db6b5f2afa584fee" target="_blank" rel="noopener noreferrer">Открыть матрицу по ПД <span aria-hidden="true">↗</span></a>
+        </section>
+      </section>
+      <section class="view" id="view-contracts" aria-labelledby="contracts-title" hidden><h1 id="contracts-title">Договорная работа</h1></section>
+      <section class="view" id="view-users" aria-labelledby="users-title" hidden>
+        <div class="eyebrow">БАЗА ЗНАНИЙ Т-БКИ</div>
+        <h1 id="users-title">Получатели сведений</h1>
+        <p class="users-lead">Кому и на каких основаниях Т-БКИ предоставляет сведения из кредитных историй.</p>
+        <p class="users-updated">Порядок предоставления сведений · Федеральный закон № 218-ФЗ «О кредитных историях»</p>
+
+        <section class="users-section users-subject" aria-labelledby="users-subject-title">
+          <div class="users-section-heading"><span class="users-section-number">01</span><h2 id="users-subject-title">Субъект кредитной истории</h2></div>
+          <p>Субъект получает сведения о собственной кредитной истории по запросу. Его представитель обращается от имени субъекта при подтверждении полномочий.</p>
+          <dl class="users-facts">
+            <div><dt>Состав</dt><dd>Титульная, основная, дополнительная (закрытая) и информационная части.</dd></div>
+            <div><dt>Срок ответа</dt><dd>При личном обращении — в день обращения; в иных случаях — не позднее трёх рабочих дней со дня получения запроса.</dd></div>
+            <div><dt>Основание</dt><dd><a href="https://www.consultant.ru/document/cons_doc_LAW_51043/f74f8426f1d26cfd87f4b4759ae393fe8f6e1a0b/" target="_blank" rel="noopener noreferrer">п. 2 ч. 1, ч. 7 ст. 6 закона № 218-ФЗ</a></dd></div>
+          </dl>
+          <details class="recipient-subcase subject-representatives">
+            <summary>Представители субъекта</summary>
+            <dl class="users-facts">
+              <div><dt>Кто обращается</dt><dd>Опекун, попечитель, иной законный представитель физического лица или представитель по доверенности, выданной в нотариальной форме.</dd></div>
+              <div><dt>Состав</dt><dd>Все четыре части кредитной истории представляемого физического лица.</dd></div>
+              <div><dt>Условия</dt><dd>Запрос в отношении представляемого субъекта; полномочия представителя должны быть подтверждены.</dd></div>
+              <div><dt>Срок ответа</dt><dd>При личном обращении представителя — в день обращения; в иных случаях — не позднее трёх рабочих дней со дня получения запроса. Применяется срок предоставления отчёта субъекту, от имени которого действует представитель.</dd></div>
+              <div><dt>Основание</dt><dd><a href="https://www.consultant.ru/document/cons_doc_LAW_51043/f74f8426f1d26cfd87f4b4759ae393fe8f6e1a0b/" target="_blank" rel="noopener noreferrer">п. 3 ч. 1, ч. 7 ст. 6 закона № 218-ФЗ</a></dd></div>
+            </dl>
+          </details>
+        </section>
+
+        <section class="users-section" aria-labelledby="users-user-title">
+          <div class="users-section-heading"><span class="users-section-number">02</span><h2 id="users-user-title">Пользователи кредитной истории</h2></div>
+          <p class="users-section-lead">Пользователь получает кредитный отчёт при наличии действующего согласия субъекта.</p>
+          <div class="recipient-list">
+            <details class="recipient-item">
+              <summary><span class="recipient-title">Пользователь кредитной истории</span><span class="recipient-hint">Отчёт с согласия субъекта</span></summary>
+              <dl class="users-facts">
+                <div><dt>Состав</dt><dd>Титульная, основная и информационная части. Дополнительная (закрытая) часть не предоставляется.</dd></div>
+                <div><dt>Условия</dt><dd>Запрос пользователя, договор с БКИ и действующее согласие субъекта на получение кредитного отчёта.</dd></div>
+                <div><dt>Срок ответа</dt><dd>Не позднее трёх рабочих дней со дня обращения с запросом после идентификации пользователя.</dd></div>
+                <div><dt>Срок согласия</dt><dd>Обычно шесть месяцев со дня оформления; для случаев, названных в ч. 10 ст. 6, — один год. При заключении сделки в период действия согласия применяются правила продления из той же части.</dd></div>
+                <div><dt>Основание</dt><dd><a href="https://www.consultant.ru/document/cons_doc_LAW_51043/f74f8426f1d26cfd87f4b4759ae393fe8f6e1a0b/" target="_blank" rel="noopener noreferrer">п. 1 ч. 1, ч. 2, 7.1, 9–10 ст. 6 закона № 218-ФЗ</a></dd></div>
+              </dl>
+            </details>
+
+          </div>
+        </section>
+
+        <section class="users-section" aria-labelledby="users-kup-title">
+          <div class="users-section-heading"><span class="users-section-number">03</span><h2 id="users-kup-title">Квалифицированные уполномоченные пользователи (КУП)</h2></div>
+          <p class="users-section-lead">КУП — рабочее обозначение этой группы на сайте, а не отдельная категория закона № 218-ФЗ. Перечисленные ниже лица и органы получают сведения по специальным основаниям, без согласия субъекта. Состав сведений и условия запроса различаются.</p>
+          <div class="recipient-list">
+
+            <details class="recipient-item">
+              <summary><span class="recipient-title">Суд и органы предварительного следствия</span><span class="recipient-hint">Дело в производстве</span></summary>
+              <dl class="users-facts">
+                <div><dt>Состав</dt><dd>Все четыре части кредитной истории.</dd></div>
+                <div><dt>Условия</dt><dd>Суд (судья) направляет запрос по делу, находящемуся в его производстве. Орган предварительного следствия — по уголовному делу, находящемуся в его производстве, при наличии согласия руководителя следственного органа.</dd></div>
+                <div><dt>Срок ответа</dt><dd>Суду — в срок, установленный в судебном запросе или определении. Следственному комитету — незамедлительно либо в срок, указанный в запросе. По запросу иного органа предварительного следствия — в указанный в нём срок.</dd></div>
+                <div><dt>Основание</dt><dd><a href="https://www.consultant.ru/document/cons_doc_LAW_51043/f74f8426f1d26cfd87f4b4759ae393fe8f6e1a0b/" target="_blank" rel="noopener noreferrer">п. 4 ч. 1 ст. 6 закона № 218-ФЗ</a>; <a href="https://www.consultant.ru/document/cons_doc_LAW_39570/40f5393df14a030cc1490cc96bf8546b02d6d5f3/" target="_blank" rel="noopener noreferrer">ч. 3 ст. 57 ГПК РФ</a>; <a href="https://www.consultant.ru/document/cons_doc_LAW_37800/14ff2a9803deb816601363ca663ae774fa04f447/" target="_blank" rel="noopener noreferrer">ч. 8 ст. 66 АПК РФ</a>; <a href="https://www.consultant.ru/document/cons_doc_LAW_108565/bb0935da96030a759fb2801c05672c75fc95e709/" target="_blank" rel="noopener noreferrer">ч. 2 ст. 7 закона № 403-ФЗ</a>.</dd></div>
+              </dl>
+            </details>
+
+            <details class="recipient-item">
+              <summary><span class="recipient-title">ФССП России</span><span class="recipient-hint">Исполнительное производство и коллекторы</span></summary>
+              <p class="recipient-intro">Получателем сведений в обоих случаях является ФССП России. Порядок ниже разделён по цели запроса.</p>
+              <div class="recipient-subcases">
+                <details class="recipient-subcase">
+                  <summary>Исполнительное производство</summary>
+                  <dl class="users-facts">
+                    <div><dt>Состав</dt><dd>Титульная и основная части кредитной истории.</dd></div>
+                    <div><dt>Условия</dt><dd>Запрос ФССП по делу, находящемуся в её производстве. Запрос и ответ направляются в форме машиночитаемых электронных документов через систему межведомственного электронного взаимодействия.</dd></div>
+                    <div><dt>Срок ответа</dt><dd>Не позднее пяти рабочих дней со дня получения запроса ФССП.</dd></div>
+                    <div><dt>Основание</dt><dd><a href="https://www.consultant.ru/document/cons_doc_LAW_51043/f74f8426f1d26cfd87f4b4759ae393fe8f6e1a0b/" target="_blank" rel="noopener noreferrer">п. 5 ч. 1 ст. 6 закона № 218-ФЗ</a>; <a href="https://www.consultant.ru/document/cons_doc_LAW_507280/30b3f8c55f65557c253227a65b908cc075ce114a/" target="_blank" rel="noopener noreferrer">закон № 137-ФЗ</a>; <a href="https://www.cbr.ru/Queries/UniDbQuery/File/90134/8587" target="_blank" rel="noopener noreferrer">Указание Банка России № 7369-У</a>.</dd></div>
+                  </dl>
+                </details>
+                <details class="recipient-subcase">
+                  <summary>Коллекторы</summary>
+                  <p class="recipient-intro">Профессиональное название сценария: проверка ФССП сведений о нарушениях при возврате просроченной задолженности. Кредитный отчёт не предоставляется коллекторской организации.</p>
+                  <dl class="users-facts">
+                    <div><dt>Состав</dt><dd>Сведения о субъекте из титульной части; сведения по каждому просроченному обязательству из основной части; сведения об источниках формирования кредитной истории и приобретателях права требования (при наличии) по этим обязательствам из дополнительной (закрытой) части.</dd></div>
+                    <div><dt>Условия</dt><dd>ФССП запрашивает сведения для проверки фактов нарушения требований при возврате просроченной задолженности. Запрос и ответ направляются в форме машиночитаемых электронных документов через систему межведомственного электронного взаимодействия.</dd></div>
+                    <div><dt>Срок ответа</dt><dd>Не позднее пяти рабочих дней со дня получения запроса ФССП.</dd></div>
+                    <div><dt>Основание</dt><dd><a href="https://www.consultant.ru/document/cons_doc_LAW_507280/30b3f8c55f65557c253227a65b908cc075ce114a/" target="_blank" rel="noopener noreferrer">п. 5.1 ч. 1 ст. 6 закона № 218-ФЗ в редакции закона № 137-ФЗ</a>; <a href="https://www.cbr.ru/Queries/UniDbQuery/File/90134/8583" target="_blank" rel="noopener noreferrer">Указание Банка России № 7370-У</a>.</dd></div>
+                  </dl>
+                </details>
+              </div>
+            </details>
+
+            <details class="recipient-item">
+              <summary><span class="recipient-title">Нотариус</span><span class="recipient-hint">Сведения о наследодателе</span></summary>
+              <dl class="users-facts">
+                <div><dt>Состав</dt><dd>Сведения о наследодателе из титульной части, о неисполненных обязательствах из основной части и об источниках по этим обязательствам из дополнительной (закрытой) части.</dd></div>
+                <div><dt>Условия</dt><dd>Запрос для реализации полномочий по наследственному делу; электронный машиночитаемый формат.</dd></div>
+                <div><dt>Срок ответа</dt><dd>Не позднее трёх рабочих дней со дня получения запроса нотариуса через единую информационную систему нотариата.</dd></div>
+                <div><dt>Основание</dt><dd><a href="https://www.consultant.ru/document/cons_doc_LAW_51043/f74f8426f1d26cfd87f4b4759ae393fe8f6e1a0b/" target="_blank" rel="noopener noreferrer">п. 6 ч. 1 ст. 6 закона № 218-ФЗ</a>; <a href="https://www.consultant.ru/document/cons_doc_LAW_1581/49ac9d260be923eab105ac76b2420219547d77c5/" target="_blank" rel="noopener noreferrer">ст. 61.1 Основ законодательства о нотариате</a>.</dd></div>
+              </dl>
+            </details>
+
+            <details class="recipient-item">
+              <summary><span class="recipient-title">Банк России</span><span class="recipient-hint">Запрос регулятора</span></summary>
+              <dl class="users-facts">
+                <div><dt>Состав</dt><dd>Все четыре части кредитной истории.</dd></div>
+                <div><dt>Условия</dt><dd>Запрос Банка России; формат и порядок предоставления устанавливаются Банком России.</dd></div>
+                <div><dt>Срок ответа</dt><dd>По запросу об одном субъекте — не позднее 60 минут с момента получения; о нескольких субъектах — не позднее десяти рабочих дней либо в более поздний срок, установленный запросом Банка России.</dd></div>
+                <div><dt>Основание</dt><dd><a href="https://www.consultant.ru/document/cons_doc_LAW_51043/f74f8426f1d26cfd87f4b4759ae393fe8f6e1a0b/" target="_blank" rel="noopener noreferrer">п. 7 ч. 1 ст. 6 закона № 218-ФЗ</a>; <a href="https://www.cbr.ru/queries/xsltblock/file/97324/-1/2212" target="_blank" rel="noopener noreferrer">п. 6 Указания Банка России № 5479-У</a>.</dd></div>
+              </dl>
+            </details>
+
+            <details class="recipient-item">
+              <summary><span class="recipient-title">Арбитражный управляющий</span><span class="recipient-hint">Дело о банкротстве субъекта</span></summary>
+              <dl class="users-facts">
+                <div><dt>Состав</dt><dd>Титульная и дополнительная (закрытая) части.</dd></div>
+                <div><dt>Условия</dt><dd>Запрос управляющего, утверждённого в деле о банкротстве субъекта кредитной истории.</dd></div>
+                <div><dt>Срок ответа</dt><dd>В течение семи календарных дней со дня получения запроса арбитражного управляющего.</dd></div>
+                <div><dt>Основание</dt><dd><a href="https://www.consultant.ru/document/cons_doc_LAW_51043/f74f8426f1d26cfd87f4b4759ae393fe8f6e1a0b/" target="_blank" rel="noopener noreferrer">п. 8 ч. 1 ст. 6 закона № 218-ФЗ</a>; <a href="https://www.consultant.ru/document/cons_doc_LAW_39331/5857cfdbe51480085ddf85786f0a77b7fe2bf62d/" target="_blank" rel="noopener noreferrer">п. 1 ст. 20.3 закона № 127-ФЗ</a>.</dd></div>
+              </dl>
+            </details>
+
+            <details class="recipient-item">
+              <summary><span class="recipient-title">Должностные лица при антикоррупционных проверках</span><span class="recipient-hint">Перечень должностей и сроки ответа</span></summary>
+              <p class="recipient-intro">Запрос вправе направить должностное лицо из перечня, утверждённого Президентом РФ. Доступны все четыре части кредитной истории для проверки в целях противодействия коррупции.</p>
+              <dl class="users-facts">
+                <div><dt>Срок ответа</dt><dd>На автоматизированный электронный запрос — не позднее следующего рабочего дня. На иной электронный или бумажный запрос — в течение пяти рабочих дней либо в указанный в запросе более поздний срок.</dd></div>
+                <div><dt>Основание</dt><dd><a href="https://www.consultant.ru/document/cons_doc_LAW_51043/f74f8426f1d26cfd87f4b4759ae393fe8f6e1a0b/" target="_blank" rel="noopener noreferrer">п. 9 ч. 1 ст. 6 закона № 218-ФЗ</a>; <a href="https://www.consultant.ru/document/cons_doc_LAW_144338/b8e216987ffc82433d91d4f22d5a7e889ed416bc/" target="_blank" rel="noopener noreferrer">перечень к Указу Президента № 309</a>; <a href="https://www.cbr.ru/Queries/XsltBlock/File/105012/-1/2555" target="_blank" rel="noopener noreferrer">Указание Банка России № 7037-У</a>.</dd></div>
+              </dl>
+              <details class="recipient-subcase officials-list">
+                <summary>Должностные лица по перечню к Указу № 309</summary>
+                <div class="officials-table-wrap">
+                  <table class="officials-table">
+                    <caption>Перечень должностных лиц, уполномоченных направлять запросы при антикоррупционных проверках</caption>
+                    <thead><tr><th scope="col">Должность по Указу № 309</th><th scope="col">Конкретный пример должности</th></tr></thead>
+                    <tbody>
+                      <tr><td><span class="officials-point">П. 1</span>Руководитель Администрации Президента Российской Федерации.</td><td>Руководитель Администрации Президента РФ.</td></tr>
+                      <tr><td><span class="officials-point">П. 2</span>Заместитель Председателя Правительства Российской Федерации — Руководитель Аппарата Правительства Российской Федерации.</td><td>Заместитель Председателя Правительства РФ — Руководитель Аппарата Правительства РФ.</td></tr>
+                      <tr><td><span class="officials-point">П. 3</span>Руководители федеральных государственных органов.</td><td>Министр финансов РФ.</td></tr>
+                      <tr><td><span class="officials-point">П. 4</span>Председатель Центрального банка Российской Федерации.</td><td>Председатель Банка России.</td></tr>
+                      <tr><td><span class="officials-point">П. 5</span>Высшие должностные лица субъектов Российской Федерации.</td><td>Губернатор Санкт-Петербурга.</td></tr>
+                      <tr><td><span class="officials-point">П. 6</span>Руководители законодательных (представительных) органов государственной власти субъектов Российской Федерации.</td><td>Председатель Законодательного Собрания Санкт-Петербурга.</td></tr>
+                      <tr><td><span class="officials-point">П. 6.1</span>Руководители органов субъектов Российской Федерации по профилактике коррупционных и иных правонарушений, специально уполномоченные высшими должностными лицами субъектов Российской Федерации и непосредственно подчинённые им.</td><td>Начальник управления по профилактике коррупционных и иных правонарушений Правительства Сахалинской области — при специальном уполномочивании губернатором.</td></tr>
+                      <tr><td><span class="officials-point">П. 7</span>Должностные лица Администрации Президента Российской Федерации и Аппарата Правительства Российской Федерации, специально уполномоченные руководителями, указанными в пунктах 1–2 перечня.</td><td>Должностное лицо Администрации Президента РФ, специально уполномоченное её руководителем.</td></tr>
+                      <tr><td><span class="officials-point">П. 8</span>Специально уполномоченные заместители должностных лиц, указанных в пунктах 3–6 перечня.</td><td>Заместитель Министра финансов РФ, специально уполномоченный министром.</td></tr>
+                      <tr><td><span class="officials-point">П. 9</span>Начальник Управления Президента Российской Федерации по вопросам государственной службы, кадров и противодействия коррупции.</td><td>Начальник Управления Президента РФ по вопросам государственной службы, кадров и противодействия коррупции.</td></tr>
+                      <tr><td><span class="officials-point">П. 10</span>Руководители государственных внебюджетных фондов Российской Федерации, государственных корпораций (компаний), иных организаций, созданных на основании федеральных законов, публично-правовых компаний.</td><td>Председатель Фонда пенсионного и социального страхования РФ.</td></tr>
+                      <tr><td><span class="officials-point">П. 11</span>Председатель Высшей квалификационной коллегии судей Российской Федерации.</td><td>Председатель Высшей квалификационной коллегии судей РФ.</td></tr>
+                      <tr><td><span class="officials-point">П. 12</span>Председатели квалификационных коллегий судей субъектов Российской Федерации.</td><td>Председатель квалификационной коллегии судей Санкт-Петербурга.</td></tr>
+                      <tr><td><span class="officials-point">П. 13</span>Председатели, заместители председателей избирательных комиссий.</td><td>Председатель Санкт-Петербургской избирательной комиссии.</td></tr>
+                      <tr><td><span class="officials-point">П. 14</span>Руководители территориальных органов федеральных государственных органов, специально уполномоченные должностными лицами, указанными в пункте 3 перечня.</td><td>Руководитель Управления ФНС России по Санкт-Петербургу, специально уполномоченный руководителем ФНС России.</td></tr>
+                      <tr><td><span class="officials-point">П. 15</span>Прокуроры субъектов Российской Федерации, приравненные к ним прокуроры специализированных прокуратур.</td><td>Прокурор Санкт-Петербурга.</td></tr>
+                      <tr><td><span class="officials-point">П. 16</span>Руководители главных следственных управлений и следственных управлений Следственного комитета Российской Федерации по субъектам Российской Федерации и приравненных к ним специализированных следственных управлений и следственных отделов Следственного комитета Российской Федерации.</td><td>Руководитель Главного следственного управления СК России по г. Санкт-Петербургу.</td></tr>
+                      <tr><td><span class="officials-point">П. 17</span>Председатели федеральных судов общей юрисдикции и федеральных арбитражных судов.</td><td>Председатель Санкт-Петербургского городского суда.</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+                <p class="officials-example">Примеры во втором столбце поясняют категории Указа. Для пунктов 6.1, 7, 8 и 14 требуется специальное уполномочивание; должность сама по себе его не подтверждает.</p>
+                <p class="officials-source">Источник: <a href="https://www.consultant.ru/document/cons_doc_LAW_144338/b8e216987ffc82433d91d4f22d5a7e889ed416bc/" target="_blank" rel="noopener noreferrer">перечень к Указу Президента РФ № 309</a> (редакция от 31.12.2025).</p>
+              </details>
+            </details>
+          </div>
+        </section>
+
+        <div class="users-note"><strong>Статус квалифицированного БКИ.</strong> В <a href="https://www.cbr.ru/Collection/Collection/File/64507/aoski_1_2026.pdf" target="_blank" rel="noopener noreferrer">обзоре Банка России за первое полугодие 2026 года</a> Т-БКИ указано среди бюро без квалифицированного статуса. Актуальный статус следует сверять по <a href="https://www.cbr.ru/ckki/registry/" target="_blank" rel="noopener noreferrer">государственному реестру</a>. Отдельные запросы о среднемесячных платежах, самозапрете и сведениях для предупреждения мошенничества по статьям 6.2–6.4 закона здесь не рассматриваются. Сведения о запрете могут входить в обычный кредитный отчёт при соблюдении условий ч. 5.1 ст. 6.</div>
+      </section>
+      <section class="view" id="view-company" aria-labelledby="company-title" hidden>
+        <div class="eyebrow">БАЗА ЗНАНИЙ Т-БКИ</div>
+        <h1 id="company-title">Карточка компании</h1>
+        <p class="company-lead">Основные сведения и реквизиты АО «Т-БКИ».</p>
+        <p class="company-updated">Актуально на 20.10.2026</p>
+        <div class="company-grid">
+          <section class="company-card company-card-wide" aria-labelledby="company-general-title">
+            <h2 id="company-general-title">Наименование и регистрация</h2>
+            <dl class="company-details">
+              <div><dt>Полное наименование</dt><dd>Акционерное общество «Технологичное бюро кредитных историй»</dd></div>
+              <div><dt>Сокращённое наименование</dt><dd>АО «Т-БКИ»</dd></div>
+              <div><dt>Наименование на английском языке</dt><dd>Joint Stock Company Technological Bureau of Credit Histories (JSC T-BCH)</dd></div>
+              <div><dt>ИНН</dt><dd>9713019770</dd></div>
+              <div><dt>КПП</dt><dd>771301001</dd></div>
+              <div><dt>ОГРН</dt><dd>1247700627855</dd></div>
+              <div><dt>Номер в реестре БКИ</dt><dd>077-00039-002</dd></div>
+            </dl>
+          </section>
+          <section class="company-card" aria-labelledby="company-contacts-title">
+            <h2 id="company-contacts-title">Адреса и контакты</h2>
+            <dl class="company-details">
+              <div><dt>Юридический адрес</dt><dd>127287, Россия, г. Москва, вн. тер. г. муниципальный округ Савеловский, ул. Хуторская 2-я, д. 38А</dd></div>
+              <div><dt>Почтовый адрес</dt><dd>127287, Россия, г. Москва, вн. тер. г. муниципальный округ Савеловский, ул. Хуторская 2-я, д. 38А</dd></div>
+              <div><dt>Телефон</dt><dd><a href="tel:+74954249905">+7 (495) 424-99-05</a></dd></div>
+              <div><dt>Электронная почта</dt><dd><a href="mailto:info@tbki.ru">info@tbki.ru</a></dd></div>
+            </dl>
+          </section>
+          <section class="company-card" aria-labelledby="company-management-title">
+            <h2 id="company-management-title">Руководство и документооборот</h2>
+            <dl class="company-details">
+              <div><dt>Генеральный директор</dt><dd>Антоненко Андрей Валерьевич</dd></div>
+              <div><dt>Главный бухгалтер</dt><dd>Дивид Вероника Юльевна</dd></div>
+              <div><dt>ЭДО</dt><dd>Есть</dd></div>
+            </dl>
+          </section>
+          <section class="company-card company-card-wide" aria-labelledby="company-bank-title">
+            <h2 id="company-bank-title">Банковские реквизиты</h2>
+            <dl class="company-details">
+              <div><dt>Банк</dt><dd>АО «ТБанк»</dd></div>
+              <div><dt>Расчётный счёт</dt><dd>40701810600000011865</dd></div>
+              <div><dt>Корреспондентский счёт</dt><dd>30101810145250000974</dd></div>
+              <div><dt>ИНН банка</dt><dd>7710140679</dd></div>
+              <div><dt>БИК банка</dt><dd>044525974</dd></div>
+            </dl>
+          </section>
+        </div>
+      </section>
+      <section class="view" id="view-links" aria-labelledby="links-title" hidden>
+        <div class="eyebrow">БАЗА ЗНАНИЙ Т-БКИ</div>
+        <h1 id="links-title">Полезные ссылки</h1>
+        <p class="links-lead">Рабочие системы, справочные материалы и папки с документами Т-БКИ.</p>
+
+        <section class="links-section" aria-labelledby="links-systems-title">
+          <h2 id="links-systems-title">Рабочие системы</h2>
+          <div class="links-grid">
+            <a class="resource-card" href="https://forge.tcsbank.ru/" target="_blank" rel="noopener noreferrer"><span class="resource-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></span><h3>Forge</h3><p>Связь с технической поддержкой.</p></a>
+            <a class="resource-card" href="https://agreements.t-tech.team/" target="_blank" rel="noopener noreferrer"><span class="resource-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></span><h3>Согласование договоров</h3><p>Bills — документы по контрагентам. Aska — согласование договоров.</p></a>
+            <a class="resource-card" href="https://consultant-plus2.tbank.ru/cgi/online.cgi?req=doc&amp;base=LAW&amp;n=487884&amp;dst=1000000001&amp;cacheid=0E3ADC3CD271BBE23A5C861DD6133DEB&amp;mode=splus&amp;rnd=T5N6dUV4WkJIrN331#mmgUAIVxK8Otcvw3" target="_blank" rel="noopener noreferrer"><span class="resource-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></span><h3>КонсультантПлюс</h3><p>Правовая справочная система. Вход под своей учётной записью.</p></a>
+          </div>
+        </section>
+
+        <section class="links-section" aria-labelledby="links-reference-title">
+          <h2 id="links-reference-title">Базы знаний и схемы</h2>
+          <div class="links-grid">
+            <a class="resource-card" href="https://wiki.tcsbank.ru/pages/viewpage.action?pageId=4743008888" target="_blank" rel="noopener noreferrer"><span class="resource-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></span><h3>База знаний по БКИ</h3><p>Страница в корпоративной Wiki.</p></a>
+            <a class="resource-card" href="https://wiki.tcsbank.ru/pages/viewpage.action?pageId=9648375253&amp;moved=true#96483752530fc2d2e85749461587785e76207b95eb" target="_blank" rel="noopener noreferrer"><span class="resource-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></span><h3>Оговорки для договоров</h3><p>Материалы в корпоративной Wiki.</p></a>
+            <a class="resource-card" href="https://whiteboard.t-tech.team/app/board/e2d1ccadffc2ae67c10c" target="_blank" rel="noopener noreferrer"><span class="resource-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></span><h3>Нормативные акты по БКИ и инициативы</h3><p>Схема вступления в силу на доске.</p></a>
+            <a class="resource-card" href="https://whiteboard.t-tech.team/app/board/e4c4036136e20838840b" target="_blank" rel="noopener noreferrer"><span class="resource-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></span><h3>Корпоративная структура</h3><p>Схема корпоративной структуры на доске.</p></a>
+          </div>
+        </section>
+
+        <section class="links-section" aria-labelledby="links-documents-title">
+          <h2 id="links-documents-title">Документы</h2>
+          <div class="links-grid">
+            <a class="resource-card" href="https://share.tinkoff.ru/login" target="_blank" rel="noopener noreferrer"><span class="resource-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></span><h3>Share</h3><p>Облачное хранилище документов с конфиденциальной информацией.</p></a>
+            <a class="resource-card" href="https://share.tinkoff.ru/f/237215369" target="_blank" rel="noopener noreferrer"><span class="resource-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></span><h3>Реестр корреспонденции</h3><p>Реестр корреспонденции в Share.</p></a>
+            <a class="resource-card" href="https://share.tinkoff.ru/f/172857572" target="_blank" rel="noopener noreferrer"><span class="resource-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></span><h3>ВНД Т-БКИ</h3><p>Папка с внутренними нормативными документами Т-БКИ в Share.</p></a>
+          </div>
+        </section>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
